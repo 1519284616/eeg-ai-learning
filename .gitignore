@@ -1,0 +1,10 @@
+# 数据与输出不入库（患者 EEG、临床表、分期结果）
+*.edf
+*.EDF
+*.xlsx
+*.csv
+*.zip
+YASA_output/
+tutorial_output/
+__pycache__/
+.DS_Store
